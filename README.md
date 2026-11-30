@@ -1,34 +1,40 @@
-# DACA Portfoolio
- 
-**Programm:** Data Analyst Career Accelerator (DACA)
-**Osaleja:** [Katariina Raid]
-**Algus:** [21.09.2026]
- 
-## Kirjeldus
- 
-See repositoorium sisaldab minu DACA õppeprojekte ja portfoolio.
- 
-## Projektid
- 
-### Week 0: Onboarding
-- GitHub seadistamine ✅
-- Supabase seadistamine ✅
- 
-### Week 1: SQL Põhitõed
-- 
- 
-### Week 2: SQL Andmete Puhastamine
-- 
- 
-## Oskused
- 
+#Portfolio
+
+**Program:** Data Analyst Career Accelerator (DACA)
+**Participant:** [Katariina Raid]
+**Duartion:** [21.09.2026-04.12.2026]
+
+## Skills
+![SQL](https://img.shields.io/badge/SQL-Analysis-blue)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
+![Excel](https://img.shields.io/badge/Excel-Reporting-green)
+
 - **SQL:** PostgreSQL, Supabase
 - **Python:** pandas, plotly (tulemas...)
 - **Visualiseerimine:** Power BI / Streamlit (tulemas...)
 - **Tööriistad:** Git, GitHub, VS Code
+
+## Description
  
-## Kontaktc
+This repository contains my DACA projects.
+ 
+## Projects
+ 
+### Week 0: Onboarding
+- GitHub setup ✅
+- Supabase setup ✅
+ 
+### Week 1: Baseline SQL 
+- 
+ 
+### Week 2: SQL Cleaning Data
+- 
+ 
+
+ 
+## Contact
  
 - **GitHub:** [github.com/Kata-Raid](https://github.com/kata-raid)
 - **Email:** kata.raid@pm.me
+- **LinkedIn:**[LinkedIn.com/Katariina-Raid](https://www.linkedin.com/in/katariina-raid-272b2a423/)
 
