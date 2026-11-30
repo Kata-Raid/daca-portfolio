@@ -1,4 +1,4 @@
-#Portfolio
+## Portfolio
 
 **Program:** Data Analyst Career Accelerator (DACA)
 **Participant:** [Katariina Raid]
