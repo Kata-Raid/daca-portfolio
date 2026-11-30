@@ -1,8 +1,8 @@
 ## Portfolio
 
 **Program:** Data Analyst Career Accelerator (DACA)
-**Participant:** [Katariina Raid]
-**Duartion:** [21.09.2026-04.12.2026]
+- **Participant:** [Katariina Raid]
+- **Duration:** [21.09.2026-04.12.2026]
 
 ## Skills
 ![SQL](https://img.shields.io/badge/SQL-Analysis-blue)
