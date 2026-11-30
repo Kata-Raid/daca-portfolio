@@ -8,7 +8,7 @@ Olen kogukonna arendamise tudeng, kellel on taust andmete analüüsis akadeemili
 Õppida andmeanalüüsi -- SQL, Python, visualiseerimine -- ja ehitada professionaalne portfoolio.
 
 # Nädala kaupa
-Nädal	Teema	Staatus
+
 - 0	Onboarding	Läbi
 - 1	SQL Basics	Läbi
 - 2	SQL Cleaning	Läbi
