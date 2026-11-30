@@ -1,6 +1,6 @@
 ## Portfolio
 
-**Program:** Data Analyst Career Accelerator (DACA)
+- **Program:** Data Analyst Career Accelerator (DACA)
 - **Participant:** [Katariina Raid]
 - **Duration:** [21.09.2026-04.12.2026]
 
