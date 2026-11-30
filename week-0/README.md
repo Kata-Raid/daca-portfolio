@@ -9,11 +9,11 @@ Olen kogukonna arendamise tudeng, kellel on taust andmete analüüsis akadeemili
 
 # Nädala kaupa
 
-- 0 | Onboarding	| Läbi
-- 1	| SQL Basics	| Läbi
-- 2	| SQL Cleaning	| Läbi
-- 3	| SQL JOINs	| Läbi
-- 4	| SQL Aggregation	| Läbi
-- 5-6	| Visualiseerimine	| Läbi
-- 7-8	| Python	| Läbi
-- 9-10	| Portfoolio + Karjäär	| Läbi
+- 0   | Onboarding	              | Läbi
+- 1	  | SQL Basics	              | Läbi
+- 2	  | SQL Cleaning	            | Läbi
+- 3	  | SQL JOINs	                | Läbi
+- 4	  | SQL Aggregation	          | Läbi
+- 5-6	| Visualiseerimine	      | Läbi
+- 7-8	| Python	                | Läbi
+- 9-10| Portfoolio + Karjäär	| Läbi
