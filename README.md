@@ -10,8 +10,8 @@
 ![Excel](https://img.shields.io/badge/Excel-Reporting-green)
 
 - **SQL:** PostgreSQL, Supabase
-- **Python:** pandas, plotly (tulemas...)
-- **Visualiseerimine:** Power BI / Streamlit (tulemas...)
+- **Python:** pandas, plotly 
+- **Visualiseerimine:** Power BI / Streamlit
 - **Tööriistad:** Git, GitHub, VS Code
 
 ## Description
