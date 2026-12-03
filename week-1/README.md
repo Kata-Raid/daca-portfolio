@@ -1,9 +1,8 @@
-# Week 1 – SQL Basics -- UrbanStyle'i andmete uurimine
 # Week 1: SQL Basics -- Exploring UrbanStyle's Data
 
 ## What I Did
-- Explored the `products` table using SQL queries
-- Found that the `eco_certified` column contains 18 missing values (`NULL`)
+- Explored the `sales` table using SQL queries
+- Found that the amount of sales without shop location was 5204
 - Contributed to creating the team's data landscape
 
 ## Key Learnings
@@ -17,8 +16,8 @@
 - Gained a better understanding of SQL query structure and filtering conditions (`AND`, `OR`)
 
 ## Files
-- `week1_products_exploration.sql` -- my SQL queries
-- `week1_results_screenshots.md` -- screenshots of the results
+- [week1_products_exploration.sql](https://github.com/Kata-Raid/daca-portfolio/blob/cf7d7d2f8788b24d6762b9b47a769023af427291/week-1/individual/week1_sales_exploration.sql) -- my SQL queries
+- [week1_results_screenshots.md](https://github.com/Kata-Raid/daca-portfolio/blob/7beec958ae0ee1248e3a9148037a0a3adc58a73a/week-1/individual/week1_results_screenshot.png) -- screenshots of the results
 
 ## Teamwork
 - [Data Landscape](https://docs.google.com/presentation/d/161mYvYUS1QDQuT8mBqgDpTf0yS7nxSFBUKqYIfqK_oo/edit?slide=id.h65b33f36280e1186_0_10#slide=id.h65b33f36280e1186_0_109)
@@ -44,31 +43,14 @@ In our team we learned to work together by creating the [Team Charter](https://g
 - created Github, Supabase environments;
 - set up VS Code;
 - Wrote README.md for Week 0.
+  
 # SETUP
 
-- 0    Onboarding	               Läbi
-- 1	   SQL Basics	               Läbi
-- 2	   SQL Cleaning	             Läbi
-- 3	   SQL JOINs	                 Läbi
-- 4	   SQL Aggregation	           Läbi
-- 5-6	 Visualization       Läbi
-- 7-8	 Python	                 Läbi
-- 9-10 Portfolio + Career	 Läbi
--
-- # Nädal 1: SQL Basics -- UrbanStyle'i andmete uurimine
-
-## Mida ma tegin
-- Uurisin sales tabelit SQL päringutega
-- Leidsin, et kaupluse asukohata müüke oli 5204
-- Osalesin meeskonna andmemaastiku koostamisel
-
-## Peamised õpid
-- [Õppetund 1] Oskan Supabaseist SQL dokumenti alla laadida
-- [Õppetund 2] 
-
-## Failid
-- [Daca portfoolio](https://github.com/Kata-Raid/daca-portfolio/blob/cf7d7d2f8788b24d6762b9b47a769023af427291/week-1/individual/week1_sales_exploration.sql) -- minu SQL päringud
-- [week1_results_screenshot.png](https://github.com/Kata-Raid/daca-portfolio/blob/7beec958ae0ee1248e3a9148037a0a3adc58a73a/week-1/individual/week1_results_screenshot.png) -- tulemuste pilt
-
-## Meeskonna töö
-- [Link meeskonna Data Landscape slaidile]
+- 0    Onboarding	               Over
+- 1	   SQL Basics	               Ongoing
+- 2	   SQL Cleaning	             Coming
+- 3	   SQL JOINs	                 Coming
+- 4	   SQL Aggregation	           Coming
+- 5-6	 Visualization       Coming
+- 7-8	 Python	                 Coming
+- 9-10 Portfolio + Career	 Coming
