@@ -1,34 +1,20 @@
-# Week 0 – Onboarding
+# Nädal 1: SOnboarding
 
-## Weekly task
+## Mida ma tegin
+- tegin set upi tööriistadele ja keskkondadele GitHub, Gemini Notebook, Supabase, ja VS Code
+- Lõin NotebookLMi, kuhu ma laadisin esimesed 4 RAG faili ja küsisin kaks küsimust - kes on põhilised inimesed UrbanStyle.ltd´s ja mis on nende rollid?; Mis on DACA 4 komponenti ja kuidas nad omavahel ühenduvad?.
+- Osalesin meeskonna andmemaastiku koostamisel
 
-During Week 0, I set up tools and environments GitHub, Gemini Notebook, Supabase, and VS Code for the DACA program.
+## Peamised õpid
+- [Õppetund 1] Oskan kasutada Gemini Notebooki ja sinna andmeid laadida
+- [Õppetund 2] Tiimitööd läbi [Team Charter](https://github.com/mariannesisask-afk/urbanstyle-turundus/blob/main/charter.md) loomise
 
-My task was setting up NotebookLM, I uploaded the first 4 RAG files, and asked two questions - who are the main people in UrbanStyle.ltd and what are their roles?;What are the 4 components of DACA and how they are connected?.
+## Failid
+- [Daca portfoolio](https://github.com/Kata-Raid/daca-portfolio/blob/cf7d7d2f8788b24d6762b9b47a769023af427291/week-1/individual/week1_sales_exploration.sql) -- minu SQL päringud
+- [week1_results_screenshot.png](https://github.com/Kata-Raid/daca-portfolio/blob/7beec958ae0ee1248e3a9148037a0a3adc58a73a/week-1/individual/week1_results_screenshot.png) -- tulemuste pilt
 
-I also set up and configured GitHub, Gemini Notebook, Supabase, and VS Code.
+## Meeskonna töö
+- [W4-session4-demo](https://docs.google.com/presentation/d/1Nc3CT6BlMXiPIJu1KvxRVRQWzAEdJ32FoD-Oh7y5uyo/edit?usp=sharing)
 
-## Lessons
-
-I learned to use Gemini Notebook by uploading data. 
-
-In our team we learned to work together by creating the [Team Charter](https://github.com/mariannesisask-afk/urbanstyle-turundus/blob/main/charter.md)
-
-## Output
-
-- NotebookLM was created;
-- First data was added to NotebookLM;
-- Audio Overview created in NotebookLM;
-- created Github, Supabase environments;
-- set up VS Code;
-- Wrote README.md for Week 0.
-# SETUP
-
-- 0    Onboarding	               Läbi
-- 1	   SQL Basics	               Läbi
-- 2	   SQL Cleaning	             Läbi
-- 3	   SQL JOINs	                 Läbi
-- 4	   SQL Aggregation	           Läbi
-- 5-6	 Visualization       Läbi
-- 7-8	 Python	                 Läbi
-- 9-10 Portfolio + Career	 Läbi
+## AI kasutamine
+- Õppisin AI kaudu kokkuvõtteid looma Notebookis
